@@ -2,7 +2,7 @@
 
 **EEM727 Operating Systems · Topic 13 · Problem Statement 13**
 
-An interactive, self-contained Virtual Lab for learning process states, Round Robin scheduling, I/O blocking, preemption and context switching. The project uses HTML, CSS and JavaScript ES modules.
+An interactive, self-contained Virtual Lab for learning process states, Round Robin scheduling, I/O blocking, preemption and context switching. The portal includes Introduction, Objective, List of experiments, Target Audience, Learning Alignment and Feedback pages. The project uses HTML, CSS and JavaScript ES modules.
 
 ## Run locally
 

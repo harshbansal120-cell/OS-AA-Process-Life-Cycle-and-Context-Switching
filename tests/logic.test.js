@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { createSimulation, runToCompletion, defaultProcesses, stepSimulation } from '../src/logic.js';
 
 const cases=[];
@@ -25,6 +26,7 @@ test('dispatch restores the blocked process saved program counter and accumulato
   s=stepSimulation(s);s=stepSimulation(s);assert.ok(s.ready.includes('P1'));
   s=stepSimulation(s);s=stepSimulation(s);assert.equal(s.running,'P1');assert.equal(s.processes[0].pc,1);assert.equal(s.processes[0].accumulator,1);
 });
+test('portal tabs are linked to their tailored content and local feedback handler',()=>{const index=readFileSync(new URL('../index.html',import.meta.url),'utf8'),app=readFileSync(new URL('../src/app.js',import.meta.url),'utf8');for(const [id,label] of [['introduction','Introduction'],['objectives','Objective'],['experimentList','List of experiments'],['audience','Target Audience'],['alignment','Learning Alignment'],['feedback','Feedback']]){assert.match(index,new RegExp(`data-page=\"${id}\"[^>]*>${label}<\\/button>`),`${label} tab missing`);assert.ok(app.includes(`${id},`),`${label} renderer missing`)}assert.ok(app.includes("localStorage.setItem('os-vlab-feedback'"));});
 test('invalid burst and quantum values are rejected',()=>{
   assert.throws(()=>createSimulation(defaultProcesses,0),/positive whole number/);
   assert.throws(()=>createSimulation([{id:'P1',name:'Process 1',cpuBurst:0,ioAfter:0,ioTicks:0}],2),/CPU burst/);

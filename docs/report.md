@@ -8,7 +8,7 @@ This Virtual Lab teaches how an operating system tracks processes through New, R
 
 ## Learning design
 
-The lab includes a short theory section, five-question self-check pretest, guided procedure, interactive simulation and five-question posttest. The pretest checks program/process distinction, Ready versus Running, scheduler role, I/O waits and saved execution context. Lessons introduce the five-state model, dispatch, preemption, process control blocks and blocking. The posttest applies these taught concepts. Every submitted answer receives an explanation beside its question.
+The portal includes Introduction, Objective, List of experiments, Target Audience, Learning Alignment and browser-local Feedback pages. The experiment then includes a short theory section, five-question self-check pretest, guided procedure, interactive simulation and five-question posttest. The pretest checks program/process distinction, Ready versus Running, scheduler role, I/O waits and saved execution context. Lessons introduce the five-state model, dispatch, preemption, process control blocks and blocking. The posttest applies these taught concepts. Every submitted answer receives an explanation beside its question.
 
 The simulation’s default workload contains three processes. P1 blocks for I/O after two of four CPU ticks; P2 needs three CPU ticks; P3 needs two. The quantum is two ticks. The learner may edit the workload and add or remove processes.
 
