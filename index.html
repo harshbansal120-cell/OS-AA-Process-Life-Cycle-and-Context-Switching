@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="An interactive Virtual Lab for process states, scheduling, blocking and operating system context switches.">
+  <title>Process Life Cycle and Context Switching | Virtual Lab</title>
+  <link rel="stylesheet" href="src/styles.css">
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="true">☰</button>
+    <a class="brand" href="#overview" aria-label="Virtual Labs home"><img src="assets/vlabs-logo.png" alt="Virtual Labs, an MoE Government of India initiative"></a>
+    <nav class="top-links" aria-label="Site links"><span class="stars" aria-label="Virtual Lab">★★★★☆</span><a href="#overview">HOME</a><a href="#contributors">ABOUT</a><a href="#references">REFERENCES</a></nav>
+  </header>
+  <div class="orange-rule"></div>
+  <div class="department">Computer Science and Engineering <span>›</span> Operating Systems Virtual Lab</div>
+  <div class="layout" id="layout">
+    <aside class="sidebar" aria-label="Experiment navigation">
+      <nav id="sideNav">
+        <button data-page="overview" class="nav-item active">Aim</button>
+        <button data-page="theory" class="nav-item">Theory</button>
+        <button data-page="pretest" class="nav-item">Pretest</button>
+        <button data-page="procedure" class="nav-item">Procedure</button>
+        <button data-page="simulator" class="nav-item">Simulation</button>
+        <button data-page="posttest" class="nav-item">Posttest</button>
+        <button data-page="references" class="nav-item">References</button>
+        <button data-page="contributors" class="nav-item">Contributors</button>
+      </nav>
+      <div class="sidebar-course"><span>COURSE</span><b>EEM727</b><small>Operating Systems</small><button id="themeToggle" class="theme-button">Toggle dark mode</button></div>
+    </aside>
+    <main id="main" tabindex="-1"></main>
+  </div>
+  <footer class="footer"><div><b>Community Links</b><span>Virtual Labs · Operating Systems</span></div><div><b>Contact Us</b><span>EEM727 Computer Science and Engineering</span></div><div><b>Follow Us</b><span>Interactive learning resource</span></div></footer>
+</body>
+</html>
